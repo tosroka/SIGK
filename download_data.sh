@@ -1,0 +1,13 @@
+echo Downloading dataset [1]...
+wget http://data.vision.ee.ethz.ch/cvl/DIV2K/DIV2K_train_LR_mild.zip -O data/temp.zip
+echo Unzipping [1]...
+unzip data/temp.zip -d data
+mv data/DIV2K_train_LR_mild data/train
+rm data/temp.zip
+
+echo Downloading dataset [2]...
+wget http://data.vision.ee.ethz.ch/cvl/DIV2K/DIV2K_valid_LR_mild.zip -O data/temp.zip
+echo Unzipping [2]...
+unzip data/temp.zip -d data
+mv data/DIV2K_valid_LR_mild data/valid
+rm data/temp.zip
